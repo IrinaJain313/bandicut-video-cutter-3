@@ -62,3 +62,4 @@ Set your output folder and choose lossless quality before your first cut. People
 Bandicut Video Cutter 3 is a product of Bandicam Company. Windows is a trademark of Microsoft Corporation. Feature availability and file format support may vary by build and edition.
 
 <!-- m:8cef28c3d4 -->
+
